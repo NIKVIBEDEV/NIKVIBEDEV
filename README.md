@@ -2,51 +2,46 @@
 
 <img src="./assets/engineering-banner.svg" alt="Nikhil Malke — Software Developer and Technical Founder" width="100%" />
 
-[![Company](https://img.shields.io/badge/INCOTEAM-Company-18222d?style=for-the-badge)](https://incoteam.in)
-[![Product](https://img.shields.io/badge/REALSAATHI-Product-18222d?style=for-the-badge)](https://realsaathi.in)
-[![GitHub](https://img.shields.io/badge/GitHub-Engineering-18222d?style=for-the-badge&logo=github)](https://github.com/NIKVIBEDEV)
+[![IncoTeam](https://img.shields.io/badge/INCOTEAM-Company-18222d?style=for-the-badge)](https://incoteam.in)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-nikhilmalke.cv-18222d?style=for-the-badge)](https://nikhilmalke.cv)
+[![GitHub](https://img.shields.io/badge/GITHUB-NIKVIBEDEV-18222d?style=for-the-badge&logo=github)](https://github.com/NIKVIBEDEV)
 
-**Mobile engineering · Backend architecture · Real-time communication · AI-assisted development**
+**Mobile engineering · Full-stack web · Real-time systems · AI-assisted development**
 
-Mumbai, India
+Founder & Managing Director, Inco Team Technology Private Limited · Mumbai, India
 
 <img src="./assets/terminal-focus.svg" alt="Mobile, backend, real-time systems and AI" width="100%" />
 
 </div>
 
----
+## Selected product work
 
-## 01 — Engineering profile
+| Product | Engineering focus | Explore |
+| --- | --- | --- |
+| **RealSaathi** | Native Android, user/host workflows, RTC, chat, wallet and admin architecture | [Case study](https://github.com/NIKVIBEDEV/realsaathi-engineering) · [Website](https://realsaathi.in) |
+| **Hisaab Mitra** | Billing workflows, invoice arithmetic and relational data design | [Repository](https://github.com/NIKVIBEDEV/hisaab-mitra) |
+| **Jyotirva Astro** | Service catalog, order intake and delivery-state architecture | [Repository](https://github.com/NIKVIBEDEV/jyotirva-astro) · [Website](https://jyotirvaastro.in) |
+| **IncoTeam** | Technology company platform and digital product strategy | [Website](https://incoteam.in) |
+| **nikhilmalke.cv** | Google Stitch design exploration and a separate responsive HTML/CSS starter | [Design case study](https://github.com/NIKVIBEDEV/developer-portfolio/blob/main/docs/stitch-portfolio.md) · [Domain](https://nikhilmalke.cv) |
 
-I'm Nikhil Malke, a software developer and Founder & Managing Director of **Inco Team Technology Private Limited**. I work on mobile applications, web platforms and backend systems, combining technical product development with business requirements, testing and deployment.
+RealSaathi is in development/QA; other product initiatives and the portfolio have individually documented scopes. Live deployment of the portfolio and original Stitch export are not verified.
 
-```yaml
-developer:
-  name: Nikhil Malke
-  focus:
-    - Mobile and full-stack product development
-    - Backend and database architecture
-    - Real-time communication systems
-    - AI-assisted engineering and automation
-  philosophy: Design the system. Build the product.
-```
+## Engineering lab
 
-## 02 — Featured repositories
+<img src="./assets/project-map.svg" alt="Selected product and engineering repositories" width="100%" />
 
-<img src="./assets/project-map.svg" alt="Six selected engineering projects and their technology focus" width="100%" />
+| Reference project | What it demonstrates | Checks |
+| --- | --- | --- |
+| [Commerce Lab](https://github.com/NIKVIBEDEV/developer-portfolio/tree/main/labs/commerce) | Responsive storefront, cart, SQLite transactions, inventory and idempotent demo checkout | [Web CI](https://github.com/NIKVIBEDEV/developer-portfolio/actions/workflows/web-labs.yml) |
+| [CRM Pipeline Lab](https://github.com/NIKVIBEDEV/developer-portfolio/tree/main/labs/crm) | Interactive lead pipeline, stage filters and metrics | [Web CI](https://github.com/NIKVIBEDEV/developer-portfolio/actions/workflows/web-labs.yml) |
+| [AI Automation Lab](https://github.com/NIKVIBEDEV/ai-automation-lab) | MCP, lexical retrieval, local API, auth, rate limit, Docker and evaluations | [![Tests](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml) |
+| [RTC Engineering Lab](https://github.com/NIKVIBEDEV/rtc-engineering-lab) | Call state machine, WebSocket reference and release automation | [![Tests](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml) |
+| [Invoice reference](https://github.com/NIKVIBEDEV/hisaab-mitra) | Decimal arithmetic and disposable PostgreSQL schema | [![Tests](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml) |
+| [Order reference](https://github.com/NIKVIBEDEV/jyotirva-astro) | Deterministic service-order transitions | [![Tests](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml) |
 
-| Repository | Scope | Validation |
-| :--- | :--- | :--- |
-| [**realsaathi-engineering**](https://github.com/NIKVIBEDEV/realsaathi-engineering) | Mobile and RTC architecture case study | Documentation |
-| [**hisaab-mitra**](https://github.com/NIKVIBEDEV/hisaab-mitra) | Invoice arithmetic and PostgreSQL reference | [![Tests](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml) |
-| [**jyotirva-astro**](https://github.com/NIKVIBEDEV/jyotirva-astro) | Service-order state reference | [![Tests](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml) |
-| [**rtc-engineering-lab**](https://github.com/NIKVIBEDEV/rtc-engineering-lab) | Deterministic call lifecycle | [![Tests](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml) |
-| [**ai-automation-lab**](https://github.com/NIKVIBEDEV/ai-automation-lab) | AI validation, HTTP API, Docker and evaluation | [![Tests](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml) |
-| [**developer-portfolio**](https://github.com/NIKVIBEDEV/developer-portfolio) | [nikhilmalke.cv](https://nikhilmalke.cv) · Google Stitch design-to-code portfolio | Starter + design case study |
+These are AI-assisted educational implementations, separate from proprietary product source. Commerce checkout is simulated; CRM uses synthetic data; live LLM credentials are not configured. The new labs are not claimed as previous client projects.
 
-*Reference implementations are AI-assisted educational samples, separate from proprietary product code.*
-
-## 03 — Technology stack
+## Engineering toolkit
 
 | Engineering domain | Toolkit |
 | :--- | :--- |
@@ -58,168 +53,59 @@ developer:
 
 **Engineering capabilities:** API integration, authentication, database migrations, row-level security, Android lifecycle management, push notifications, admin dashboards, transaction workflows, debugging and quality assurance.
 
-## 04 — Selected products
+**Reference technologies:** Python, SQLite, WebSocket, Docker, OpenAPI, MCP, GitHub Actions and CodeQL.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [RealSaathi](https://realsaathi.in)
-**Mobile & real-time communication**
-
-Native Android product with user and host workflows, audio/video communication, messaging, wallet infrastructure and administrative operations.
-
-`Kotlin` `Supabase` `Firebase` `Stream`
-
-**Status:** Development / QA
-
-[Engineering case study →](./docs/realsaathi.md)
-
-</td>
-<td width="50%" valign="top">
-
-### Hisaab Mitra
-**Business software**
-
-Billing and invoicing product initiative focused on GST workflows, configurable invoice templates and digital business management.
-
-`Billing` `Invoicing` `Business workflows`
-
-**Status:** Product initiative
-
-[Engineering case study →](./docs/hisaab-mitra.md)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Jyotirva Astro](https://jyotirvaastro.in)
-**Digital service platform**
-
-Service catalog, customer intake, online ordering and report-delivery workflows.
-
-`Web` `Service architecture` `Automation`
-
-**Status:** Product initiative
-
-[Engineering case study →](./docs/jyotirva-astro.md)
-
-</td>
-<td width="50%" valign="top">
-
-### [IncoTeam](https://incoteam.in)
-**Technology company platform**
-
-Corporate presence for software development, product engineering and business automation initiatives.
-
-`Web` `Product strategy` `Technology services`
-
-**Status:** Company platform
-
-</td>
-</tr>
-</table>
-
-### [nikhilmalke.cv](https://nikhilmalke.cv) — Personal developer website
-
-Google Stitch design exploration for a professional developer portfolio, with a dark engineering visual identity, terminal-inspired introduction, project showcases, technical skills and founder branding. A separate responsive HTML/CSS implementation starter is maintained in the public repository.
-
-[Design case study](https://github.com/NIKVIBEDEV/developer-portfolio/blob/main/docs/stitch-portfolio.md) · [Source starter](https://github.com/NIKVIBEDEV/developer-portfolio)
-
-**Status:** Design and implementation starter documented; live deployment unverified.
-
-## 05 — System architecture
-
-High-level overview of the RealSaathi technology ecosystem.
+## Engineering architecture & notes
 
 ```mermaid
-flowchart TD
-    U[Android application] --> A[Firebase Authentication]
-    U --> B[Backend APIs]
-    U <--> R[Stream Video SDK]
-    D[Admin dashboard] --> B
-    B --> P[(PostgreSQL)]
-    B --> S[Storage]
-    N[Firebase Cloud Messaging] --> U
-    B --> W[Wallet and business workflows]
-    W --> P
+flowchart LR
+    A[Android or web client] --> B[Auth and API layer]
+    B --> C[(PostgreSQL)]
+    A <--> D[Real-time SDK]
+    E[Admin dashboard] --> B
+    F[Push notifications] --> A
 ```
 
-**Engineering priorities:** reliable call lifecycle, explicit access boundaries, consistent transaction handling and maintainable product workflows.
+High-level illustrative product architecture. [RealSaathi architecture & QA](./docs/realsaathi.md) · [Commerce & CRM engineering notes](https://github.com/NIKVIBEDEV/developer-portfolio/blob/main/docs/engineering-notes.md) · [Google Stitch design study](https://github.com/NIKVIBEDEV/developer-portfolio/blob/main/docs/stitch-portfolio.md) · [RTC release v0.1.0](https://github.com/NIKVIBEDEV/rtc-engineering-lab/releases/tag/v0.1.0)
 
-## 06 — AI & automation
+I use AI-assisted engineering for design exploration, prototyping, code review, debugging and test planning. LLM integrations, agent workflows, MCP and retrieval are explored through public reference examples; live model evaluation is not claimed.
 
-[**Explore the AI Automation Lab**](https://github.com/NIKVIBEDEV/ai-automation-lab): structured output validation, a synthetic model adapter, a local HTTP API and human-reviewed routing. The lab also includes a local MCP stdio server, lexical retrieval prototype, optional OpenAI adapter, bearer authentication and rate limiting. CI tests the provider adapter with a mock; live calls require separately configured credentials. No live LLM deployment is claimed.
+## Quality & development workflow
 
-**Reproducible engineering:** [OpenAPI contract](https://github.com/NIKVIBEDEV/ai-automation-lab/blob/main/openapi.json) · [Docker demo](https://github.com/NIKVIBEDEV/ai-automation-lab#api-contract-evaluation-and-container) · [Validation evaluation](https://github.com/NIKVIBEDEV/ai-automation-lab/blob/main/evaluation.py) · [PostgreSQL reference](https://github.com/NIKVIBEDEV/hisaab-mitra/tree/main/db).
+[![Portfolio checks](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml/badge.svg)](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml)
+[![CodeQL](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/codeql.yml/badge.svg)](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/codeql.yml)
+[![Web labs](https://github.com/NIKVIBEDEV/developer-portfolio/actions/workflows/web-labs.yml/badge.svg)](https://github.com/NIKVIBEDEV/developer-portfolio/actions/workflows/web-labs.yml)
 
-I use AI-assisted engineering for technical research, code review, debugging, test planning, documentation and rapid prototyping.
+[Security policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [AI coverage artifacts](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml) · [RTC coverage artifacts](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml) · [Browser demo screenshots (workflow artifacts)](https://github.com/NIKVIBEDEV/developer-portfolio/actions/workflows/web-labs.yml)
 
-**Areas of exploration:** LLM integrations, agent workflows, Model Context Protocol (MCP), automated business processes and intelligent support systems.
-
-```text
-Requirements → Architecture → Implementation → Review → QA → Iteration
-```
-
-## 07 — Product research
-
-- **Joyo Live:** product study of social engagement, live-room workflows and moderation. No claim of development ownership or affiliation.
-
-## 08 — Engineering lab
-
-### RTC lifecycle reference
-
-A compact, AI-assisted reference implementation of a deterministic call-state machine, with six unit tests covering lifecycle transitions, duplicate events and stale events. It is a standalone educational example, not proprietary product source code.
-
-[Explore code and tests →](./examples/rtc-lifecycle) · [CI workflow →](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml)
-
-## 09 — GitHub activity
-
-[![Engineering portfolio checks](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml/badge.svg)](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml)
+## Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/activity.svg" alt="Actual GitHub profile statistics" width="100%" />
-
-<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/contributions.svg" alt="Animated GitHub contribution calendar" width="100%" />
-
-</div>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/snake.svg" alt="Animated serpentine trace over the actual contribution calendar" width="100%" />
-
-<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/isometric.svg" alt="Isometric contribution calendar with scaled column heights" width="100%" />
-
-<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/languages.svg" alt="Top public repository language bytes" width="100%" />
+<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/activity.svg" alt="Actual GitHub statistics" width="100%" />
+<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/snake.svg" alt="Animated trace over contribution data" width="100%" />
+<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/languages.svg" alt="Public repository source language distribution" width="100%" />
 
 </div>
 
-*Generated from GitHub API data. Refreshed weekly by GitHub Actions. Language percentages describe public source-code bytes, not proficiency.*
+<details>
+<summary>Additional contribution visualizations and research notes</summary>
 
-## 10 — Engineering notes
+<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/contributions.svg" alt="Animated contribution calendar" width="100%" />
+<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/isometric.svg" alt="Isometric contribution calendar" width="100%" />
 
-**Verified development workflows:** [AI lab tests and coverage](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml) · [RTC socket tests and coverage](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml) · [RTC reference release v0.1.0](https://github.com/NIKVIBEDEV/rtc-engineering-lab/releases/tag/v0.1.0).
+Activity data comes from GitHub APIs and refreshes weekly. Language percentages are source-code bytes, not proficiency.
 
-[![CodeQL analysis](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/codeql.yml/badge.svg)](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/codeql.yml)
+Joyo Live is a product research study of live-room interaction and moderation, not a claim of affiliation or development ownership.
 
-[Security policy](./SECURITY.md) · [Contribution guidelines](./CONTRIBUTING.md) · [Development workflows](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions)
-
-- [Real-time communication architecture and QA notes](./docs/realsaathi.md)
-- [Public repositories](https://github.com/NIKVIBEDEV?tab=repositories)
-- [Actual contribution activity](https://github.com/NIKVIBEDEV)
-- [Activity and calendar refresh workflow](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml) — weekly automation for API-backed activity visualizations.
-
-Proprietary application code, production credentials and confidential infrastructure remain private.
-
+</details>
 
 ---
 
 <div align="center">
 
-**NIKVIBEDEV / BUILD WITH PURPOSE**
+**NIKHIL MALKE / DESIGN THE SYSTEM. BUILD THE PRODUCT.**
 
-[Company](https://incoteam.in) · [RealSaathi](https://realsaathi.in) · [GitHub](https://github.com/NIKVIBEDEV)
+[Company](https://incoteam.in) · [Portfolio domain](https://nikhilmalke.cv) · [All public repositories](https://github.com/NIKVIBEDEV?tab=repositories)
 
 </div>

@@ -10,6 +10,8 @@
 
 Mumbai, India
 
+<img src="./assets/terminal-focus.svg" alt="Mobile, backend, real-time systems and AI" width="100%" />
+
 </div>
 
 ---
@@ -36,10 +38,10 @@ developer:
 | Repository | Scope | Validation |
 | :--- | :--- | :--- |
 | [**realsaathi-engineering**](https://github.com/NIKVIBEDEV/realsaathi-engineering) | Mobile and RTC architecture case study | Documentation |
-| [**hisaab-mitra**](https://github.com/NIKVIBEDEV/hisaab-mitra) | Invoice arithmetic reference | [![Tests](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml) |
+| [**hisaab-mitra**](https://github.com/NIKVIBEDEV/hisaab-mitra) | Invoice arithmetic and PostgreSQL reference | [![Tests](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml) |
 | [**jyotirva-astro**](https://github.com/NIKVIBEDEV/jyotirva-astro) | Service-order state reference | [![Tests](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml) |
 | [**rtc-engineering-lab**](https://github.com/NIKVIBEDEV/rtc-engineering-lab) | Deterministic call lifecycle | [![Tests](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml) |
-| [**ai-automation-lab**](https://github.com/NIKVIBEDEV/ai-automation-lab) | Structured AI-output validation and local HTTP API | [![Tests](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml) |
+| [**ai-automation-lab**](https://github.com/NIKVIBEDEV/ai-automation-lab) | AI validation, HTTP API, Docker and evaluation | [![Tests](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml) |
 | [**developer-portfolio**](https://github.com/NIKVIBEDEV/developer-portfolio) | Responsive personal website starter | Starter |
 
 *Reference implementations are AI-assisted educational samples, separate from proprietary product code.*
@@ -141,6 +143,8 @@ flowchart TD
 ## 06 — AI & automation
 
 [**Explore the AI Automation Lab**](https://github.com/NIKVIBEDEV/ai-automation-lab): structured output validation, a synthetic model adapter, a local HTTP API and human-reviewed routing. No live LLM deployment is claimed.
+
+**Reproducible engineering:** [OpenAPI contract](https://github.com/NIKVIBEDEV/ai-automation-lab/blob/main/openapi.json) · [Docker demo](https://github.com/NIKVIBEDEV/ai-automation-lab#api-contract-evaluation-and-container) · [Validation evaluation](https://github.com/NIKVIBEDEV/ai-automation-lab/blob/main/evaluation.py) · [PostgreSQL reference](https://github.com/NIKVIBEDEV/hisaab-mitra/tree/main/db).
 
 I use AI-assisted engineering for technical research, code review, debugging, test planning, documentation and rapid prototyping.
 

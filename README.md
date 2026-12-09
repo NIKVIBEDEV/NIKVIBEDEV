@@ -1,96 +1,145 @@
 <div align="center">
 
-<img src="./assets/engineering-banner.svg" alt="Nikhil Namdev Malke | Software Developer & Technical Founder" width="100%"/>
+<img src="./assets/engineering-banner.svg" alt="Nikhil Namdev Malke — Software Developer and Technical Founder" width="100%" />
 
-[![IncoTeam](https://img.shields.io/badge/COMPANY-INCOTEAM-101810?style=for-the-badge&logoColor=white)](https://incoteam.in)
-[![RealSaathi](https://img.shields.io/badge/PRODUCT-REALSAATHI-101810?style=for-the-badge)](https://realsaathi.in)
-[![GitHub](https://img.shields.io/badge/GITHUB-NIKVIBEDEV-101810?style=for-the-badge&logo=github)](https://github.com/NIKVIBEDEV)
+[![Company](https://img.shields.io/badge/INCOTEAM-Company-18222d?style=for-the-badge)](https://incoteam.in)
+[![Product](https://img.shields.io/badge/REALSAATHI-Product-18222d?style=for-the-badge)](https://realsaathi.in)
+[![GitHub](https://img.shields.io/badge/GitHub-Engineering-18222d?style=for-the-badge&logo=github)](https://github.com/NIKVIBEDEV)
 
-**Building digital products across mobile, web, backend and real-time communication.**
+**Mobile engineering · Backend architecture · Real-time communication · AI-assisted development**
 
-Mumbai, India · Founder & Managing Director, Inco Team Technology Private Limited
+Mumbai, India
 
 </div>
 
 ---
 
-## 01 / About me
+## 01 — Engineering profile
 
-I am a product-focused software developer and technical founder. My work spans native Android applications, backend infrastructure, real-time communication, administrative dashboards and technology-driven business solutions.
+I'm Nikhil Namdev Malke, a software developer and Founder & Managing Director of **Inco Team Technology Private Limited**. I work on mobile applications, web platforms and backend systems, combining technical product development with business requirements, testing and deployment.
 
-```kotlin
-data class Developer(
-    val name: String = "Nikhil Namdev Malke",
-    val handle: String = "NIKVIBEDEV",
-    val role: String = "Software Developer & Technical Founder",
-    val focus: List<String> = listOf(
-        "Android", "Backend", "Real-Time Communication",
-        "Product Engineering", "AI-Assisted Development"
-    ),
-    val philosophy: String = "Build. Learn. Improve."
-)
+```yaml
+developer:
+  name: Nikhil Namdev Malke
+  focus:
+    - Mobile and full-stack product development
+    - Backend and database architecture
+    - Real-time communication systems
+    - AI-assisted engineering and automation
+  philosophy: Design the system. Build the product.
 ```
 
-## 02 / Engineering toolkit
+## 02 — Technology stack
 
-| Domain | Technologies & tools |
+| Engineering domain | Toolkit |
 | :--- | :--- |
-| Languages & web | ![Kotlin](https://img.shields.io/badge/Kotlin-151b23?style=flat-square&logo=kotlin) ![JavaScript](https://img.shields.io/badge/JavaScript-151b23?style=flat-square&logo=javascript) ![SQL](https://img.shields.io/badge/SQL-151b23?style=flat-square) ![HTML](https://img.shields.io/badge/HTML5-151b23?style=flat-square&logo=html5) ![CSS](https://img.shields.io/badge/CSS3-151b23?style=flat-square&logo=css) |
-| Mobile | ![Android](https://img.shields.io/badge/Android-151b23?style=flat-square&logo=android) ![Android Studio](https://img.shields.io/badge/Android_Studio-151b23?style=flat-square&logo=androidstudio) |
-| Backend & data | ![Supabase](https://img.shields.io/badge/Supabase-151b23?style=flat-square&logo=supabase) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-151b23?style=flat-square&logo=postgresql) ![Firebase](https://img.shields.io/badge/Firebase-151b23?style=flat-square&logo=firebase) |
-| Communication | ![Stream](https://img.shields.io/badge/Stream_Video-151b23?style=flat-square) ![RTC](https://img.shields.io/badge/RTC-151b23?style=flat-square) ![FCM](https://img.shields.io/badge/FCM-151b23?style=flat-square&logo=firebase) |
-| Tooling | ![GitHub](https://img.shields.io/badge/GitHub-151b23?style=flat-square&logo=github) ![Vite](https://img.shields.io/badge/Vite-151b23?style=flat-square&logo=vite) ![REST](https://img.shields.io/badge/REST_APIs-151b23?style=flat-square) |
+| **Languages & web** | ![Kotlin](https://img.shields.io/badge/Kotlin-18222d?style=flat-square&logo=kotlin&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-18222d?style=flat-square&logo=javascript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-18222d?style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-18222d?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-18222d?style=flat-square&logo=css&logoColor=white) |
+| **Mobile engineering** | ![Android](https://img.shields.io/badge/Android-18222d?style=flat-square&logo=android&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-18222d?style=flat-square&logo=androidstudio&logoColor=white) ![Firebase Cloud Messaging](https://img.shields.io/badge/Firebase%20Cloud%20Messaging-18222d?style=flat-square&logo=firebase&logoColor=white) |
+| **Backend & data** | ![Supabase](https://img.shields.io/badge/Supabase-18222d?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18222d?style=flat-square&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-18222d?style=flat-square&logo=firebase&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-18222d?style=flat-square) ![Edge Functions](https://img.shields.io/badge/Edge%20Functions-18222d?style=flat-square) |
+| **Real-time systems** | ![Stream Video](https://img.shields.io/badge/Stream%20Video-18222d?style=flat-square) ![RTC](https://img.shields.io/badge/RTC-18222d?style=flat-square) ![Presence](https://img.shields.io/badge/Presence-18222d?style=flat-square) ![Messaging](https://img.shields.io/badge/Messaging-18222d?style=flat-square) |
+| **Development tools** | ![Git](https://img.shields.io/badge/Git-18222d?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-18222d?style=flat-square&logo=github&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-18222d?style=flat-square&logo=vite&logoColor=white) |
 
-**Engineering focus:** Authentication · API integration · Row-level security · Database migrations · Push notifications · Android foreground services · Wallet workflows · System debugging · QA
+**Engineering capabilities:** API integration, authentication, database migrations, row-level security, Android lifecycle management, push notifications, admin dashboards, transaction workflows, debugging and quality assurance.
 
-**Exploration:** AI agents · LLM integrations · MCP · Business automation · Live streaming architecture
+## 03 — Selected products
 
-## 03 / Selected work
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Product | Engineering focus | Status |
-| :--- | :--- | :--- |
-| [**RealSaathi**](https://realsaathi.in) | Native Android, RTC, Firebase, Supabase, messaging, virtual currency, admin operations | In development / QA |
-| **Hisaab Mitra** | GST invoicing, billing and business software | Product initiative |
-| [**Jyotirva Astro**](https://jyotirvaastro.in) | Digital service catalog, ordering and report delivery workflows | Product initiative |
-| [**IncoTeam**](https://incoteam.in) | Corporate technology platform and product development | Company platform |
+### [RealSaathi](https://realsaathi.in)
+**Mobile & real-time communication**
 
-### RealSaathi / System overview
+Native Android product with user and host workflows, audio/video communication, messaging, wallet infrastructure and administrative operations.
+
+`Kotlin` `Supabase` `Firebase` `Stream`
+
+**Status:** Development / QA
+
+[Engineering case study →](./docs/realsaathi.md)
+
+</td>
+<td width="50%" valign="top">
+
+### Hisaab Mitra
+**Business software**
+
+Billing and invoicing product initiative focused on GST workflows, configurable invoice templates and digital business management.
+
+`Billing` `Invoicing` `Business workflows`
+
+**Status:** Product initiative
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Jyotirva Astro](https://jyotirvaastro.in)
+**Digital service platform**
+
+Service catalog, customer intake, online ordering and report-delivery workflows.
+
+`Web` `Service architecture` `Automation`
+
+**Status:** Product initiative
+
+</td>
+<td width="50%" valign="top">
+
+### [IncoTeam](https://incoteam.in)
+**Technology company platform**
+
+Corporate presence for software development, product engineering and business automation initiatives.
+
+`Web` `Product strategy` `Technology services`
+
+**Status:** Company platform
+
+</td>
+</tr>
+</table>
+
+## 04 — System architecture
+
+High-level overview of the RealSaathi technology ecosystem.
 
 ```mermaid
-flowchart LR
-    A[Android App] --> B[Firebase Auth]
-    A --> C[Supabase APIs]
-    A --> D[Stream Video]
-    C --> E[(PostgreSQL)]
-    C --> F[Storage]
-    G[Admin Dashboard] --> C
-    H[Firebase Cloud Messaging] --> A
+flowchart TD
+    U[Android application] --> A[Firebase Authentication]
+    U --> B[Backend APIs]
+    U <--> R[Stream Video SDK]
+    D[Admin dashboard] --> B
+    B --> P[(PostgreSQL)]
+    B --> S[Storage]
+    N[Firebase Cloud Messaging] --> U
+    B --> W[Wallet and business workflows]
+    W --> P
 ```
 
-Current engineering focus: call lifecycle reliability, user and host workflows, messaging, database access controls, and administrative operations. Video and billing workflows remain subject to development and validation.
+**Engineering priorities:** reliable call lifecycle, explicit access boundaries, consistent transaction handling and maintainable product workflows.
 
-### Additional product studies
+## 05 — AI & automation
 
-- **Mollo Live** — live entertainment, host and agency workflows, virtual gifting.
-- **Joyo Live** — social engagement, live rooms and moderation systems.
-- **Kaya Audio Party** — multi-user audio rooms, microphone controls and media playback.
+I use AI-assisted engineering for technical research, code review, debugging, test planning, documentation and rapid prototyping.
 
-These are product and architecture study areas, not claims of ownership or authorship.
-
-## 04 / Engineering approach
+**Areas of exploration:** LLM integrations, agent workflows, Model Context Protocol (MCP), automated business processes and intelligent support systems.
 
 ```text
-Discover  ->  Architect  ->  Build  ->  Integrate  ->  Test  ->  Improve
+Requirements → Architecture → Implementation → Review → QA → Iteration
 ```
 
-- Design systems around practical business requirements.
-- Keep authentication, data access and transaction boundaries explicit.
-- Validate real-time communication across application lifecycle states.
-- Treat testing, security and maintainability as core product requirements.
+## 06 — Product research
 
-## 05 / Open source & activity
+- **Joyo Live:** product study of social engagement, live-room workflows and moderation. No claim of development ownership or affiliation.
 
-Explore my [public repositories](https://github.com/NIKVIBEDEV?tab=repositories) and [GitHub profile activity](https://github.com/NIKVIBEDEV). Proprietary product code and credentials are kept private.
+## 07 — Engineering notes & activity
+
+- [Real-time communication architecture and QA notes](./docs/realsaathi.md)
+- [Public repositories](https://github.com/NIKVIBEDEV?tab=repositories)
+- [Actual contribution activity](https://github.com/NIKVIBEDEV)
+
+Proprietary application code, production credentials and confidential infrastructure remain private.
 
 ---
 
@@ -98,6 +147,6 @@ Explore my [public repositories](https://github.com/NIKVIBEDEV?tab=repositories)
 
 **NIKVIBEDEV / BUILD WITH PURPOSE**
 
-[Company website](https://incoteam.in) · [Featured product](https://realsaathi.in) · [GitHub](https://github.com/NIKVIBEDEV)
+[Company](https://incoteam.in) · [RealSaathi](https://realsaathi.in) · [GitHub](https://github.com/NIKVIBEDEV)
 
 </div>

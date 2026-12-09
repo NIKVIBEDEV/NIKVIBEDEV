@@ -168,6 +168,21 @@ A compact, AI-assisted reference implementation of a deterministic call-state ma
 
 Proprietary application code, production credentials and confidential infrastructure remain private.
 
+
+## 10 — Featured repositories
+
+| Repository | Scope |
+| :--- | :--- |
+| [realsaathi-engineering](https://github.com/NIKVIBEDEV/realsaathi-engineering) | Public mobile and RTC architecture case study |
+| [hisaab-mitra](https://github.com/NIKVIBEDEV/hisaab-mitra) | Invoice arithmetic reference and tests |
+| [jyotirva-astro](https://github.com/NIKVIBEDEV/jyotirva-astro) | Service-order state reference and tests |
+| [rtc-engineering-lab](https://github.com/NIKVIBEDEV/rtc-engineering-lab) | Deterministic call lifecycle reference |
+| [ai-automation-lab](https://github.com/NIKVIBEDEV/ai-automation-lab) | Structured AI-output validation and human review |
+| [developer-portfolio](https://github.com/NIKVIBEDEV/developer-portfolio) | Responsive static personal website starter |
+
+Reference implementations are AI-assisted educational samples, not production product source code.
+
+
 ---
 
 <div align="center">

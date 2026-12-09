@@ -29,7 +29,20 @@ developer:
   philosophy: Design the system. Build the product.
 ```
 
-## 02 — Technology stack
+## 02 — Featured repositories
+
+| Repository | Scope | Validation |
+| :--- | :--- | :--- |
+| [**realsaathi-engineering**](https://github.com/NIKVIBEDEV/realsaathi-engineering) | Mobile and RTC architecture case study | Documentation |
+| [**hisaab-mitra**](https://github.com/NIKVIBEDEV/hisaab-mitra) | Invoice arithmetic reference | [![Tests](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml) |
+| [**jyotirva-astro**](https://github.com/NIKVIBEDEV/jyotirva-astro) | Service-order state reference | [![Tests](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml) |
+| [**rtc-engineering-lab**](https://github.com/NIKVIBEDEV/rtc-engineering-lab) | Deterministic call lifecycle | [![Tests](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml) |
+| [**ai-automation-lab**](https://github.com/NIKVIBEDEV/ai-automation-lab) | Structured AI-output validation | [![Tests](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml) |
+| [**developer-portfolio**](https://github.com/NIKVIBEDEV/developer-portfolio) | Responsive personal website starter | Starter |
+
+*Reference implementations are AI-assisted educational samples, separate from proprietary product code.*
+
+## 03 — Technology stack
 
 | Engineering domain | Toolkit |
 | :--- | :--- |
@@ -41,7 +54,7 @@ developer:
 
 **Engineering capabilities:** API integration, authentication, database migrations, row-level security, Android lifecycle management, push notifications, admin dashboards, transaction workflows, debugging and quality assurance.
 
-## 03 — Selected products
+## 04 — Selected products
 
 <table>
 <tr>
@@ -104,7 +117,7 @@ Corporate presence for software development, product engineering and business au
 </tr>
 </table>
 
-## 04 — System architecture
+## 05 — System architecture
 
 High-level overview of the RealSaathi technology ecosystem.
 
@@ -123,7 +136,7 @@ flowchart TD
 
 **Engineering priorities:** reliable call lifecycle, explicit access boundaries, consistent transaction handling and maintainable product workflows.
 
-## 05 — AI & automation
+## 06 — AI & automation
 
 I use AI-assisted engineering for technical research, code review, debugging, test planning, documentation and rapid prototyping.
 
@@ -133,11 +146,11 @@ I use AI-assisted engineering for technical research, code review, debugging, te
 Requirements → Architecture → Implementation → Review → QA → Iteration
 ```
 
-## 06 — Product research
+## 07 — Product research
 
 - **Joyo Live:** product study of social engagement, live-room workflows and moderation. No claim of development ownership or affiliation.
 
-## 07 — Engineering lab
+## 08 — Engineering lab
 
 ### RTC lifecycle reference
 
@@ -145,7 +158,7 @@ A compact, AI-assisted reference implementation of a deterministic call-state ma
 
 [Explore code and tests →](./examples/rtc-lifecycle) · [CI workflow →](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml)
 
-## 08 — GitHub activity
+## 09 — GitHub activity
 
 [![Engineering portfolio checks](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml/badge.svg)](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml)
 
@@ -159,7 +172,7 @@ A compact, AI-assisted reference implementation of a deterministic call-state ma
 
 *Generated from GitHub API data. Refreshed weekly by GitHub Actions.*
 
-## 09 — Engineering notes
+## 10 — Engineering notes
 
 - [Real-time communication architecture and QA notes](./docs/realsaathi.md)
 - [Public repositories](https://github.com/NIKVIBEDEV?tab=repositories)
@@ -167,20 +180,6 @@ A compact, AI-assisted reference implementation of a deterministic call-state ma
 - [Activity and calendar refresh workflow](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml) — weekly automation for API-backed activity visualizations.
 
 Proprietary application code, production credentials and confidential infrastructure remain private.
-
-
-## 10 — Featured repositories
-
-| Repository | Scope |
-| :--- | :--- |
-| [realsaathi-engineering](https://github.com/NIKVIBEDEV/realsaathi-engineering) | Public mobile and RTC architecture case study |
-| [hisaab-mitra](https://github.com/NIKVIBEDEV/hisaab-mitra) | Invoice arithmetic reference and tests |
-| [jyotirva-astro](https://github.com/NIKVIBEDEV/jyotirva-astro) | Service-order state reference and tests |
-| [rtc-engineering-lab](https://github.com/NIKVIBEDEV/rtc-engineering-lab) | Deterministic call lifecycle reference |
-| [ai-automation-lab](https://github.com/NIKVIBEDEV/ai-automation-lab) | Structured AI-output validation and human review |
-| [developer-portfolio](https://github.com/NIKVIBEDEV/developer-portfolio) | Responsive static personal website starter |
-
-Reference implementations are AI-assisted educational samples, not production product source code.
 
 
 ---

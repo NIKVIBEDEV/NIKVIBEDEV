@@ -133,11 +133,20 @@ Requirements → Architecture → Implementation → Review → QA → Iteration
 
 - **Joyo Live:** product study of social engagement, live-room workflows and moderation. No claim of development ownership or affiliation.
 
-## 07 — Engineering notes & activity
+## 07 — Engineering lab
+
+### RTC lifecycle reference
+
+A compact, AI-assisted reference implementation of a deterministic call-state machine, with six unit tests covering lifecycle transitions, duplicate events and stale events. It is a standalone educational example, not proprietary product source code.
+
+[Explore code and tests →](./examples/rtc-lifecycle) · [CI workflow →](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml)
+
+## 08 — Engineering notes & activity
 
 - [Real-time communication architecture and QA notes](./docs/realsaathi.md)
 - [Public repositories](https://github.com/NIKVIBEDEV?tab=repositories)
 - [Actual contribution activity](https://github.com/NIKVIBEDEV)
+- [Activity and calendar refresh workflow](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml) — weekly automation for API-backed activity visualizations.
 
 Proprietary application code, production credentials and confidential infrastructure remain private.
 

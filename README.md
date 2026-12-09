@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/engineering-banner.svg" alt="Nikhil Namdev Malke — Software Developer and Technical Founder" width="100%" />
+<img src="./assets/engineering-banner.svg" alt="Nikhil Malke — Software Developer and Technical Founder" width="100%" />
 
 [![Company](https://img.shields.io/badge/INCOTEAM-Company-18222d?style=for-the-badge)](https://incoteam.in)
 [![Product](https://img.shields.io/badge/REALSAATHI-Product-18222d?style=for-the-badge)](https://realsaathi.in)
@@ -16,11 +16,11 @@ Mumbai, India
 
 ## 01 — Engineering profile
 
-I'm Nikhil Namdev Malke, a software developer and Founder & Managing Director of **Inco Team Technology Private Limited**. I work on mobile applications, web platforms and backend systems, combining technical product development with business requirements, testing and deployment.
+I'm Nikhil Malke, a software developer and Founder & Managing Director of **Inco Team Technology Private Limited**. I work on mobile applications, web platforms and backend systems, combining technical product development with business requirements, testing and deployment.
 
 ```yaml
 developer:
-  name: Nikhil Namdev Malke
+  name: Nikhil Malke
   focus:
     - Mobile and full-stack product development
     - Backend and database architecture

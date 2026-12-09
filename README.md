@@ -31,13 +31,15 @@ developer:
 
 ## 02 — Featured repositories
 
+<img src="./assets/project-map.svg" alt="Six selected engineering projects and their technology focus" width="100%" />
+
 | Repository | Scope | Validation |
 | :--- | :--- | :--- |
 | [**realsaathi-engineering**](https://github.com/NIKVIBEDEV/realsaathi-engineering) | Mobile and RTC architecture case study | Documentation |
 | [**hisaab-mitra**](https://github.com/NIKVIBEDEV/hisaab-mitra) | Invoice arithmetic reference | [![Tests](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/hisaab-mitra/actions/workflows/tests.yml) |
 | [**jyotirva-astro**](https://github.com/NIKVIBEDEV/jyotirva-astro) | Service-order state reference | [![Tests](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml) |
 | [**rtc-engineering-lab**](https://github.com/NIKVIBEDEV/rtc-engineering-lab) | Deterministic call lifecycle | [![Tests](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml) |
-| [**ai-automation-lab**](https://github.com/NIKVIBEDEV/ai-automation-lab) | Structured AI-output validation | [![Tests](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml) |
+| [**ai-automation-lab**](https://github.com/NIKVIBEDEV/ai-automation-lab) | Structured AI-output validation and local HTTP API | [![Tests](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml) |
 | [**developer-portfolio**](https://github.com/NIKVIBEDEV/developer-portfolio) | Responsive personal website starter | Starter |
 
 *Reference implementations are AI-assisted educational samples, separate from proprietary product code.*
@@ -138,6 +140,8 @@ flowchart TD
 
 ## 06 — AI & automation
 
+[**Explore the AI Automation Lab**](https://github.com/NIKVIBEDEV/ai-automation-lab): structured output validation, a synthetic model adapter, a local HTTP API and human-reviewed routing. No live LLM deployment is claimed.
+
 I use AI-assisted engineering for technical research, code review, debugging, test planning, documentation and rapid prototyping.
 
 **Areas of exploration:** LLM integrations, agent workflows, Model Context Protocol (MCP), automated business processes and intelligent support systems.
@@ -173,6 +177,10 @@ A compact, AI-assisted reference implementation of a deterministic call-state ma
 *Generated from GitHub API data. Refreshed weekly by GitHub Actions.*
 
 ## 10 — Engineering notes
+
+[![CodeQL analysis](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/codeql.yml/badge.svg)](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/codeql.yml)
+
+[Security policy](./SECURITY.md) · [Contribution guidelines](./CONTRIBUTING.md) · [Development workflows](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions)
 
 - [Real-time communication architecture and QA notes](./docs/realsaathi.md)
 - [Public repositories](https://github.com/NIKVIBEDEV?tab=repositories)

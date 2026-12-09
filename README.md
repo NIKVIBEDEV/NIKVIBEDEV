@@ -70,6 +70,8 @@ Billing and invoicing product initiative focused on GST workflows, configurable 
 
 **Status:** Product initiative
 
+[Engineering case study →](./docs/hisaab-mitra.md)
+
 </td>
 </tr>
 <tr>
@@ -83,6 +85,8 @@ Service catalog, customer intake, online ordering and report-delivery workflows.
 `Web` `Service architecture` `Automation`
 
 **Status:** Product initiative
+
+[Engineering case study →](./docs/jyotirva-astro.md)
 
 </td>
 <td width="50%" valign="top">

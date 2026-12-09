@@ -141,7 +141,21 @@ A compact, AI-assisted reference implementation of a deterministic call-state ma
 
 [Explore code and tests →](./examples/rtc-lifecycle) · [CI workflow →](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml)
 
-## 08 — Engineering notes & activity
+## 08 — GitHub activity
+
+[![Engineering portfolio checks](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml/badge.svg)](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/portfolio.yml)
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/activity.svg" alt="Actual GitHub profile statistics" width="100%" />
+
+<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/contributions.svg" alt="Animated GitHub contribution calendar" width="100%" />
+
+</div>
+
+*Generated from GitHub API data. Refreshed weekly by GitHub Actions.*
+
+## 09 — Engineering notes
 
 - [Real-time communication architecture and QA notes](./docs/realsaathi.md)
 - [Public repositories](https://github.com/NIKVIBEDEV?tab=repositories)

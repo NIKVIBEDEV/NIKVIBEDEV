@@ -1,0 +1,67 @@
+name: Engineering portfolio checks
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "examples/**"
+      - "scripts/**"
+      - ".github/workflows/portfolio.yml"
+  schedule:
+    - cron: "35 3 * * 1"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portfolio-refresh
+  cancel-in-progress: false
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Test RTC reference
+        run: python3 -m unittest discover -s examples/rtc-lifecycle -v
+      - name: Check activity generator syntax
+        run: python3 -m py_compile scripts/profile_activity.py
+
+  activity:
+    needs: tests
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Generate public activity visualizations
+        env:
+          PROFILE_USER: NIKVIBEDEV
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile_activity.py
+      - name: Publish generated SVGs on dedicated branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          temp_dir="$(mktemp -d)"
+          cp profile-output/*.svg "$temp_dir/"
+          rm -rf profile-output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin profile-output >/dev/null; then
+            git fetch origin profile-output
+            git switch -c profile-output FETCH_HEAD
+          else
+            git switch --orphan profile-output
+          fi
+          cp "$temp_dir/"*.svg .
+          git add activity.svg contributions.svg
+          if git diff --cached --quiet; then
+            echo "No visual data changes."
+          else
+            git commit -m "Refresh GitHub activity visualizations"
+            git push origin HEAD:refs/heads/profile-output
+          fi

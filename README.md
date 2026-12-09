@@ -142,7 +142,7 @@ flowchart TD
 
 ## 06 — AI & automation
 
-[**Explore the AI Automation Lab**](https://github.com/NIKVIBEDEV/ai-automation-lab): structured output validation, a synthetic model adapter, a local HTTP API and human-reviewed routing. No live LLM deployment is claimed.
+[**Explore the AI Automation Lab**](https://github.com/NIKVIBEDEV/ai-automation-lab): structured output validation, a synthetic model adapter, a local HTTP API and human-reviewed routing. The lab also includes a local MCP stdio server, lexical retrieval prototype, optional OpenAI adapter, bearer authentication and rate limiting. CI tests the provider adapter with a mock; live calls require separately configured credentials. No live LLM deployment is claimed.
 
 **Reproducible engineering:** [OpenAPI contract](https://github.com/NIKVIBEDEV/ai-automation-lab/blob/main/openapi.json) · [Docker demo](https://github.com/NIKVIBEDEV/ai-automation-lab#api-contract-evaluation-and-container) · [Validation evaluation](https://github.com/NIKVIBEDEV/ai-automation-lab/blob/main/evaluation.py) · [PostgreSQL reference](https://github.com/NIKVIBEDEV/hisaab-mitra/tree/main/db).
 
@@ -178,9 +178,21 @@ A compact, AI-assisted reference implementation of a deterministic call-state ma
 
 </div>
 
-*Generated from GitHub API data. Refreshed weekly by GitHub Actions.*
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/snake.svg" alt="Animated serpentine trace over the actual contribution calendar" width="100%" />
+
+<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/isometric.svg" alt="Isometric contribution calendar with scaled column heights" width="100%" />
+
+<img src="https://raw.githubusercontent.com/NIKVIBEDEV/NIKVIBEDEV/profile-output/languages.svg" alt="Top public repository language bytes" width="100%" />
+
+</div>
+
+*Generated from GitHub API data. Refreshed weekly by GitHub Actions. Language percentages describe public source-code bytes, not proficiency.*
 
 ## 10 — Engineering notes
+
+**Verified development workflows:** [AI lab tests and coverage](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml) · [RTC socket tests and coverage](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml) · [RTC reference release v0.1.0](https://github.com/NIKVIBEDEV/rtc-engineering-lab/releases/tag/v0.1.0).
 
 [![CodeQL analysis](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/codeql.yml/badge.svg)](https://github.com/NIKVIBEDEV/NIKVIBEDEV/actions/workflows/codeql.yml)
 

@@ -58,7 +58,7 @@ jobs:
             git switch --orphan profile-output
           fi
           cp "$temp_dir/"*.svg .
-          git add activity.svg contributions.svg
+          git add activity.svg contributions.svg snake.svg isometric.svg languages.svg
           if git diff --cached --quiet; then
             echo "No visual data changes."
           else

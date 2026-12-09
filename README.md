@@ -42,7 +42,7 @@ developer:
 | [**jyotirva-astro**](https://github.com/NIKVIBEDEV/jyotirva-astro) | Service-order state reference | [![Tests](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/jyotirva-astro/actions/workflows/tests.yml) |
 | [**rtc-engineering-lab**](https://github.com/NIKVIBEDEV/rtc-engineering-lab) | Deterministic call lifecycle | [![Tests](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/rtc-engineering-lab/actions/workflows/tests.yml) |
 | [**ai-automation-lab**](https://github.com/NIKVIBEDEV/ai-automation-lab) | AI validation, HTTP API, Docker and evaluation | [![Tests](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/NIKVIBEDEV/ai-automation-lab/actions/workflows/tests.yml) |
-| [**developer-portfolio**](https://github.com/NIKVIBEDEV/developer-portfolio) | Responsive personal website starter | Starter |
+| [**developer-portfolio**](https://github.com/NIKVIBEDEV/developer-portfolio) | [nikhilmalke.cv](https://nikhilmalke.cv) · Google Stitch design-to-code portfolio | Starter + design case study |
 
 *Reference implementations are AI-assisted educational samples, separate from proprietary product code.*
 
@@ -54,7 +54,7 @@ developer:
 | **Mobile engineering** | ![Android](https://img.shields.io/badge/Android-18222d?style=flat-square&logo=android&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-18222d?style=flat-square&logo=androidstudio&logoColor=white) ![Firebase Cloud Messaging](https://img.shields.io/badge/Firebase%20Cloud%20Messaging-18222d?style=flat-square&logo=firebase&logoColor=white) |
 | **Backend & data** | ![Supabase](https://img.shields.io/badge/Supabase-18222d?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18222d?style=flat-square&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-18222d?style=flat-square&logo=firebase&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-18222d?style=flat-square) ![Edge Functions](https://img.shields.io/badge/Edge%20Functions-18222d?style=flat-square) |
 | **Real-time systems** | ![Stream Video](https://img.shields.io/badge/Stream%20Video-18222d?style=flat-square) ![RTC](https://img.shields.io/badge/RTC-18222d?style=flat-square) ![Presence](https://img.shields.io/badge/Presence-18222d?style=flat-square) ![Messaging](https://img.shields.io/badge/Messaging-18222d?style=flat-square) |
-| **Development tools** | ![Git](https://img.shields.io/badge/Git-18222d?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-18222d?style=flat-square&logo=github&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-18222d?style=flat-square&logo=vite&logoColor=white) |
+| **Development tools** | ![Google Stitch](https://img.shields.io/badge/Google%20Stitch-18222d?style=flat-square) ![Git](https://img.shields.io/badge/Git-18222d?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-18222d?style=flat-square&logo=github&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-18222d?style=flat-square&logo=vite&logoColor=white) |
 
 **Engineering capabilities:** API integration, authentication, database migrations, row-level security, Android lifecycle management, push notifications, admin dashboards, transaction workflows, debugging and quality assurance.
 
@@ -120,6 +120,14 @@ Corporate presence for software development, product engineering and business au
 </td>
 </tr>
 </table>
+
+### [nikhilmalke.cv](https://nikhilmalke.cv) — Personal developer website
+
+Google Stitch design exploration for a professional developer portfolio, with a dark engineering visual identity, terminal-inspired introduction, project showcases, technical skills and founder branding. A separate responsive HTML/CSS implementation starter is maintained in the public repository.
+
+[Design case study](https://github.com/NIKVIBEDEV/developer-portfolio/blob/main/docs/stitch-portfolio.md) · [Source starter](https://github.com/NIKVIBEDEV/developer-portfolio)
+
+**Status:** Design and implementation starter documented; live deployment unverified.
 
 ## 05 — System architecture
 
